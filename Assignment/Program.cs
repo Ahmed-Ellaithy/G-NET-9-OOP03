@@ -25,6 +25,22 @@
             #endregion
 
 
+            #region Q2
+            // a) protected field :
+            // accessible in child class even if it is in another assembly
+            // not accessible from outside using an object instance
+
+
+            // b) protected internal : accessible from same assembly and from derived classes in other assemblies
+            // private protected : accessible from same assembly and from derived classes in same assembly
+
+            // c) sealed class : prevents inheritance
+            // sealed method ": prevents overriding in child classes
+
+
+            // d) yes , you can create objects from sealed classes because sealed only prevents inheritance not object creation
+            #endregion
+
 
             #endregion
         }
